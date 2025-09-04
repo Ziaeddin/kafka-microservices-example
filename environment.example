@@ -1,0 +1,22 @@
+# Environment Variables for Production Deployment
+# Copy this file to .env and update with your actual values
+
+# Database Configuration
+ORDER_DB_NAME=orderdb
+ORDER_DB_USER=orderuser
+ORDER_DB_PASSWORD=your_secure_password_here
+
+PORTFOLIO_DB_NAME=portfoliodb
+PORTFOLIO_DB_USER=portfoliouser
+PORTFOLIO_DB_PASSWORD=your_secure_password_here
+
+# Kafka Configuration
+KAFKA_BOOTSTRAP_SERVERS=localhost:9092
+
+# Application Configuration
+DB_URL_ORDER=jdbc:postgresql://localhost:5432/orderdb
+DB_URL_PORTFOLIO=jdbc:postgresql://localhost:5432/portfoliodb
+DB_USERNAME_ORDER=orderuser
+DB_PASSWORD_ORDER=your_secure_password_here
+DB_USERNAME_PORTFOLIO=portfoliouser
+DB_PASSWORD_PORTFOLIO=your_secure_password_here

@@ -1,0 +1,57 @@
+# Interview and Learning Materials (Local Only)
+INTERVIEW_PREP.md
+QUICK_START.md
+TEST_SCENARIOS.md
+
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Java
+target/
+*.jar
+*.war
+*.ear
+*.class
+*.log
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Spring Boot
+*.pid
+application-*.properties
+application-*.yml
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+*.out
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.env
+
+# Backup files
+*.bak
+*.tmp
+*~
+
+# Security - Never commit these
+**/secrets/
+**/*secret*
+**/*password*
+**/*key*
+application-prod.yml
+application-production.yml
